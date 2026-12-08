@@ -18,3 +18,19 @@ data/*.db
 data/company.db
 data/chat_history.tmp
 documents/
+
+# Local databases and chat history
+data/chat_history.json
+data/chat_history_backup.json
+data/*.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
