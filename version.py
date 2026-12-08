@@ -1,0 +1,5 @@
+"""Single source of truth for the release number (shown in the UI, the API, the README and the CHANGELOG)."""
+__version__ = "2.2.1"
+RELEASE_DATE = "2026-12-08"
+A2UI_SPEC_VERSION = "0.8"
+APP_NAME = "Deep Agent Assistant"

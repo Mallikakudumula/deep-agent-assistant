@@ -1,0 +1,11 @@
+# Web UI and document readers
+flask
+pypdf
+python-docx
+python-dotenv
+
+# Deep Agent runtime and supported LLM providers
+deepagents
+langchain
+langchain-groq
+langchain-ollama
